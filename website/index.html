@@ -7,7 +7,8 @@
   <meta name="theme-color" content="#edf3fa">
   <title>Swallow · Hugo 桌面写作与发布工具</title>
   <link rel="icon" href="assets/appicon.png">
-  <link rel="stylesheet" href="swallow.css">
+  <link rel="stylesheet" href="swallow.css?v=2">
+  <script src="preview.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">跳至正文</a>
@@ -21,18 +22,27 @@
     <section class="hero">
       <div class="wrap hero-layout">
         <div class="hero-copy">
-          <p class="category">开源 Hugo 桌面客户端</p>
-          <h1>写作和发布<br>你的 Hugo 博客</h1>
-          <p class="intro">用 Markdown 写作，随时在本地预览。草稿自动保存，核对改动后即可发布整站。</p>
+          <p class="category">开源桌面客户端</p>
+          <h1>你的 Hugo 写作桌面</h1>
+          <p class="intro">用 Markdown 写作，草稿自动保存。随时预览 Hugo 站点，核对改动后发布整站。</p>
           <div class="actions"><a class="button" href="https://github.com/rangwea/swallow/releases/latest">下载 Swallow</a></div>
           <p class="platforms">macOS 与 Windows 下载 · Linux 可从源码构建</p>
         </div>
         <div class="hero-stage">
-          <figure class="screenshot hero-shot">
+          <figure class="screenshot hero-shot" id="product-preview">
+            <div class="preview-heading">Swallow 工作台</div>
             <a href="assets/editor-v1.5.png" aria-label="查看 Markdown 编辑器原图">
               <img src="assets/editor-v1.5.png" width="1200" height="780" alt="Swallow 编辑器，左侧为 Markdown 源文，右侧为实时预览" fetchpriority="high">
             </a>
-            <figcaption><span>Markdown 分栏编辑</span><a href="assets/editor-v1.5.png">查看原图</a></figcaption>
+            <figcaption>
+              <span class="preview-caption">Markdown 分栏编辑</span>
+              <div class="preview-controls" role="group" aria-label="切换工作台截图" hidden>
+                <button type="button" aria-pressed="false" data-image="home" data-description="文章列表，支持按标题和标签搜索">文章库</button>
+                <button type="button" aria-pressed="true" data-image="editor" data-description="Swallow 编辑器，左侧为 Markdown 源文，右侧为实时预览">Markdown 编辑</button>
+                <button type="button" aria-pressed="false" data-image="publishing" data-description="发布中心显示发布目标、冻结快照和待发布文章">发布中心</button>
+              </div>
+              <a class="preview-original" href="assets/editor-v1.5.png" aria-label="查看 Markdown 编辑原图">查看原图</a>
+            </figcaption>
           </figure>
         </div>
       </div>
