@@ -1,0 +1,70 @@
+:root {
+  color: #142538;
+  background: #fafbfd;
+  font: 16px/1.65 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --ink: #142538;
+  --muted: #465c72;
+  --blue: #174c86;
+  --line: #d1ddea;
+  --pale: #edf3fa;
+}
+* { box-sizing: border-box; }
+body, figure, h1, h2, h3, p { margin: 0; }
+a { color: var(--blue); text-underline-offset: .24em; }
+a:focus-visible { outline: 3px solid #286bb1; outline-offset: 5px; }
+.wrap { width: min(100% - 3rem, 1080px); margin-inline: auto; }
+.header, .footer { display: flex; align-items: center; gap: 1.25rem; min-height: 64px; }
+.header { justify-content: space-between; }
+.brand { display: inline-flex; align-items: center; gap: .55rem; color: var(--ink); font-size: 1.06rem; font-weight: 650; text-decoration: none; }
+.header nav { display: flex; flex-wrap: wrap; gap: clamp(.85rem, 3vw, 2rem); }
+.header nav a, .footer a { text-decoration: none; }
+.header nav a:hover, .footer a:hover { text-decoration: underline; }
+.skip { position: absolute; transform: translateY(-150%); padding: .6rem; background: white; }
+.skip:focus { transform: translateY(0); }
+.hero { background: #f3f7fb; border-block: 1px solid var(--line); padding-block: clamp(2.5rem, 5vw, 4.5rem); }
+.hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.35fr);
+  align-items: center;
+  gap: clamp(2rem, 4vw, 3.25rem);
+}
+.hero-stage { min-width: 0; }
+.feature-grid { display: grid; align-items: center; gap: clamp(2rem, 5vw, 5rem); }
+.category { color: var(--blue); font-size: .8125rem; font-weight: 600; margin-bottom: .65rem; }
+h1 { font-size: clamp(1.875rem, 3.3vw, 2.625rem); line-height: 1.24; letter-spacing: -.025em; font-weight: 650; }
+h2 { font-size: clamp(1.375rem, 2.6vw, 1.875rem); line-height: 1.35; letter-spacing: -.02em; font-weight: 650; }
+h3 { font-size: 1rem; font-weight: 650; }
+.intro { font-size: .9375rem; max-width: 24em; margin-top: 1rem; }
+p, figcaption { color: var(--muted); }
+.actions { margin-top: 1.25rem; }
+.button { display: inline-flex; align-items: center; min-height: 44px; background: var(--blue); color: white; border-radius: .5rem; padding: .5rem 1rem; font-size: .875rem; font-weight: 600; text-decoration: none; }
+.button:hover { background: #103862; }
+.hero-shot a:focus-visible { outline-offset: 2px; }
+.platforms { margin-top: .85rem; font-size: .8125rem; }
+.screenshot { padding: .5rem .5rem 0; border-radius: 1rem; border: 1px solid var(--line); background: #fff; box-shadow: 0 8px 24px #163b640e; }
+.screenshot > a { display: block; }
+.screenshot img { display: block; width: 100%; height: auto; border-radius: .55rem; }
+.screenshot figcaption { display: flex; justify-content: space-between; align-items: center; gap: .5rem; flex-wrap: wrap; padding: .5rem .35rem; font-size: .8125rem; }
+.screenshot figcaption a { display: inline-block; padding-block: .2rem; }
+.section { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.section-head p, .feature-grid p, .closing p { margin-top: .7rem; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6rem; padding: 0; margin: 2rem 0 0; list-style-position: inside; }
+.steps li { border-top: 2px solid #a8bfd7; padding-top: 1.15rem; }
+.steps li::marker { color: var(--blue); font-weight: 800; }
+.steps h3 { display: inline; }
+.steps p { margin-top: .55rem; }
+.publishing { background: var(--pale); border-block: 1px solid var(--line); }
+.feature-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, .8fr); }
+.closing { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; flex-wrap: wrap; }
+.footer { border-top: 1px solid var(--line); flex-wrap: wrap; font-size: .9rem; }
+.footer .brand { margin-right: auto; }
+@media (max-width: 760px) {
+  .wrap { width: calc(100% - 2rem); }
+  .hero-layout, .feature-grid, .steps { grid-template-columns: 1fr; }
+  .feature-grid > div { grid-row: 1; }
+  .header { gap: .75rem; }
+  .header nav { font-size: .875rem; }
+}
+@media (max-width: 420px) {
+  .header nav a { display: inline-block; padding-block: .25rem; }
+}
