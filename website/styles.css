@@ -17,7 +17,7 @@ a:focus-visible { outline: 3px solid #286bb1; outline-offset: 5px; }
 .header, .footer { display: flex; align-items: center; gap: 1.25rem; min-height: 75px; }
 .header { justify-content: space-between; }
 .brand { display: inline-flex; align-items: center; gap: .55rem; color: var(--ink); font-size: 1.2rem; font-weight: 780; text-decoration: none; }
-.header nav, .guide-nav { display: flex; flex-wrap: wrap; gap: clamp(.85rem, 3vw, 2rem); }
+.header nav { display: flex; flex-wrap: wrap; gap: clamp(.85rem, 3vw, 2rem); }
 .header nav a, .footer a { text-decoration: none; }
 .header nav a:hover, .footer a:hover { text-decoration: underline; }
 .skip { position: absolute; transform: translateY(-150%); padding: .6rem; background: white; }
@@ -42,11 +42,8 @@ p, figcaption { color: var(--muted); }
 .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .9rem 1.35rem; margin-top: 1.65rem; }
 .button { display: inline-block; background: var(--blue); color: white; border-radius: .55rem; padding: .65rem 1.15rem; font-weight: 700; text-decoration: none; }
 .button:hover { background: #103862; }
-.button-outline { color: var(--ink); background: transparent; border: 1px solid var(--line); }
-.button-outline:hover { background: var(--pale); }
 .hero-shot { border-color: #8094ac; }
 .hero-shot a:focus-visible { outline-offset: 2px; }
-.secondary { font-weight: 700; }
 .platforms { margin-top: .85rem; font-size: .85rem; }
 .screenshot { padding: .5rem .5rem 0; border-radius: 1rem; border: 1px solid var(--line); background: #fff; box-shadow: 0 18px 36px #163b6414; }
 .screenshot > a { display: block; }
@@ -62,17 +59,9 @@ p, figcaption { color: var(--muted); }
 .steps p { margin-top: .55rem; }
 .publishing { background: var(--pale); border-block: 1px solid var(--line); }
 .feature-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, .8fr); }
-.targets { margin-bottom: 1rem; }
 .closing { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; flex-wrap: wrap; }
 .footer { border-top: 1px solid var(--line); flex-wrap: wrap; font-size: .9rem; }
 .footer .brand { margin-right: auto; }
-.guide { max-width: 760px; }
-.guide h1 { letter-spacing: -.055em; }
-.guide .intro { max-width: none; }
-.guide-nav { margin-block: 1.5rem 2.5rem; padding: .8rem 1rem; border: 1px solid var(--line); border-radius: .6rem; background: var(--pale); }
-.guide section { scroll-margin-top: 1.5rem; }
-.guide section + section { margin-top: 2.25rem; }
-.guide section p { margin-top: .7rem; }
 @media (max-width: 760px) {
   .wrap { width: calc(100% - 2rem); }
   .feature-grid, .steps { grid-template-columns: 1fr; }

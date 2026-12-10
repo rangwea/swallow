@@ -35,7 +35,7 @@ jobs:
       - name: Prepare website
         run: |
           mkdir -p _site/assets
-          cp website/index.html website/guide.html website/styles.css _site/
+          cp website/index.html website/styles.css _site/
           cp assets/appicon.png doc/images/editor-v1.5.png doc/images/publishing-v1.5.png _site/assets/
       - uses: actions/upload-pages-artifact@v3
         with:
