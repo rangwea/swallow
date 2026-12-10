@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Swallow 是面向 Hugo 的开源桌面写作与发布工具，支持 Markdown、本地预览和整站发布。">
+  <meta name="theme-color" content="#edf3fa">
+  <title>Swallow · Hugo 桌面写作与发布工具</title>
+  <link rel="icon" href="assets/appicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳至正文</a>
+  <header class="wrap header">
+    <a class="brand" href="./"><img src="assets/appicon.png" alt="" width="36" height="36">Swallow</a>
+    <nav aria-label="主导航">
+      <a href="#workspace">工作台</a><a href="guide.html">使用指南</a><a href="https://github.com/rangwea/swallow">GitHub</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="category">Hugo 桌面客户端</p>
+          <h1>写文章，<br>也发布整站。</h1>
+          <p class="intro">用 Markdown 写作，在本地预览 Hugo 站点，确认改动后再发布。草稿和文章都保存在本机。</p>
+          <div class="actions"><a class="button" href="https://github.com/rangwea/swallow/releases/latest">下载 Swallow</a><a class="secondary" href="guide.html">阅读使用指南</a></div>
+          <p class="platforms">macOS 与 Windows 下载 · Linux 可从源码构建</p>
+        </div>
+        <figure class="screenshot hero-shot">
+          <img src="assets/editor-v1.5.png" alt="Swallow 编辑器，左侧为 Markdown 源文，右侧为实时预览">
+          <figcaption>Swallow 桌面工作台 · Markdown 分栏编辑</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="workspace" class="wrap section" aria-labelledby="workspace-title">
+      <div class="section-head"><h2 id="workspace-title">从草稿到上线</h2><p>用同一个工作台找文章、写作和检查即将发布的改动。</p></div>
+      <ol class="steps">
+        <li><h3>整理文章</h3><p>按标题或标签搜索，在列表中查看文章和发布状态。误删的文章可从回收站恢复。</p></li>
+        <li><h3>写作与预览</h3><p>独立草稿自动保存。边写边看 Markdown 渲染效果，也可以启动本地预览检查整个 Hugo 站点。</p></li>
+        <li><h3>审阅并发布</h3><p>发布中心会生成整站快照。核对文章和资源变更后再发布，并在历史记录中查看结果。</p></li>
+      </ol>
+    </section>
+    <section class="publishing section">
+      <div class="wrap feature-grid">
+        <figure class="screenshot"><img src="assets/publishing-v1.5.png" alt="发布中心显示发布目标、冻结快照和待发布文章" loading="lazy"><figcaption>发布中心 · 审阅待发布的整站快照</figcaption></figure>
+        <div><h2>先看改了什么，再发布。</h2><p>各发布目标独立记录上一次成功发布。遇到失败时，可以重试同一份快照，或核验远端结果。</p><p class="targets">支持 GitHub、Netlify、腾讯云 COS、阿里云 OSS。</p><a class="secondary" href="guide.html#publish">了解发布流程</a></div>
+      </div>
+    </section>
+    <section class="wrap section closing">
+      <div><h2>开始写你的 Hugo 博客</h2><p>Swallow 采用 GPL-3.0 许可证，源码和发行版均在 GitHub。</p></div>
+      <a class="button" href="https://github.com/rangwea/swallow/releases/latest">查看最新发行版</a>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="./">Swallow</a><a href="https://github.com/rangwea/swallow/issues">反馈问题</a><a href="https://github.com/rangwea/swallow/blob/main/LICENSE">GPL-3.0 许可证</a></footer>
+</body>
+</html>

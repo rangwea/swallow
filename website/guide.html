@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Swallow 使用指南，了解如何安装、写作、预览和发布 Hugo 博客。">
+  <title>使用指南 · Swallow</title>
+  <link rel="icon" href="assets/appicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳至正文</a>
+  <header class="wrap header">
+    <a class="brand" href="./"><img src="assets/appicon.png" alt="" width="36" height="36">Swallow</a>
+    <nav aria-label="主导航"><a href="./">官网</a><a href="guide.html" aria-current="page">使用指南</a><a href="https://github.com/rangwea/swallow">GitHub</a></nav>
+  </header>
+  <main id="main" class="wrap section guide">
+    <h1>使用指南</h1>
+    <p class="intro">从安装 Swallow 到发布第一篇 Hugo 博客文章。</p>
+    <nav class="guide-nav" aria-label="本页目录"><a href="#install">安装</a><a href="#write">写作</a><a href="#preview">预览</a><a href="#publish">发布</a></nav>
+    <section id="install"><h2>安装 Swallow</h2><p>打开 <a href="https://github.com/rangwea/swallow/releases/latest">GitHub Releases</a>，在 Assets 中下载对应的 macOS 或 Windows 构建。Linux 用户可按<a href="https://github.com/rangwea/swallow#development">源码构建说明</a>安装依赖并自行构建。</p></section>
+    <section id="write"><h2>创建站点并开始写作</h2><p>创建 Hugo 站点，选择适合博客的主题，再新建文章。编辑器支持 Markdown、分栏预览、标签和图片插入。编辑时会自动保存独立草稿，准备好后手动保存为正式文章。</p><p><a href="https://github.com/rangwea/swallow/blob/main/docs/writing-protection.md">了解草稿恢复与回收站</a></p></section>
+    <section id="preview"><h2>预览整个站点</h2><p>编辑器的预览用于检查正文。启动本地站点预览后，在浏览器中检查主题、页面布局和文章链接。</p></section>
+    <section id="publish"><h2>审阅并发布到远端</h2><p>在部署设置中配置目标，进入发布中心并准备快照。检查文章和资源变更后，确认发布整站。独立本地草稿不会随站点发布。</p><p>如果发布失败，可在发布中心查看进度和历史，使用原快照重试，或在结果不确定时核验远端状态。</p><p><a href="https://github.com/rangwea/swallow/blob/main/docs/publishing-center.md">阅读发布中心文档</a></p></section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="./">Swallow</a><a href="https://github.com/rangwea/swallow/issues">反馈问题</a><a href="https://github.com/rangwea/swallow/blob/main/LICENSE">GPL-3.0 许可证</a></footer>
+</body>
+</html>
