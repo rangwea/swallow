@@ -19,18 +19,22 @@
   </header>
   <main id="main">
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
-          <p class="category">Hugo 桌面客户端</p>
-          <h1>写文章，<br>也发布整站。</h1>
-          <p class="intro">用 Markdown 写作，在本地预览 Hugo 站点，确认改动后再发布。草稿和文章都保存在本机。</p>
-          <div class="actions"><a class="button" href="https://github.com/rangwea/swallow/releases/latest">下载 Swallow</a><a class="secondary" href="guide.html">阅读使用指南</a></div>
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="category">开源 Hugo 桌面客户端</p>
+          <h1>写作、预览，<wbr>发布你的 Hugo 博客</h1>
+          <p class="intro">用 Markdown 写作，随时在本地预览。草稿自动保存，核对改动后即可发布整站。</p>
+          <div class="actions"><a class="button" href="https://github.com/rangwea/swallow/releases/latest">下载 Swallow</a><a class="button button-outline" href="guide.html">使用指南</a></div>
           <p class="platforms">macOS 与 Windows 下载 · Linux 可从源码构建</p>
         </div>
-        <figure class="screenshot hero-shot">
-          <img src="assets/editor-v1.5.png" alt="Swallow 编辑器，左侧为 Markdown 源文，右侧为实时预览">
-          <figcaption>Swallow 桌面工作台 · Markdown 分栏编辑</figcaption>
-        </figure>
+        <div class="hero-stage">
+          <figure class="screenshot hero-shot">
+            <a href="assets/editor-v1.5.png" aria-label="查看 Markdown 编辑器原图">
+              <img src="assets/editor-v1.5.png" width="1200" height="780" alt="Swallow 编辑器，左侧为 Markdown 源文，右侧为实时预览" fetchpriority="high">
+            </a>
+            <figcaption><span>Markdown 分栏编辑</span><a href="assets/editor-v1.5.png">查看原图</a></figcaption>
+          </figure>
+        </div>
       </div>
     </section>
     <section id="workspace" class="wrap section" aria-labelledby="workspace-title">
@@ -43,7 +47,10 @@
     </section>
     <section class="publishing section">
       <div class="wrap feature-grid">
-        <figure class="screenshot"><img src="assets/publishing-v1.5.png" alt="发布中心显示发布目标、冻结快照和待发布文章" loading="lazy"><figcaption>发布中心 · 审阅待发布的整站快照</figcaption></figure>
+        <figure class="screenshot">
+          <a href="assets/publishing-v1.5.png" aria-label="查看发布中心原图"><img src="assets/publishing-v1.5.png" width="1200" height="780" alt="发布中心显示发布目标、冻结快照和待发布文章" loading="lazy"></a>
+          <figcaption><span>发布中心 · 审阅整站快照</span><a href="assets/publishing-v1.5.png">查看原图</a></figcaption>
+        </figure>
         <div><h2>先看改了什么，再发布。</h2><p>各发布目标独立记录上一次成功发布。遇到失败时，可以重试同一份快照，或核验远端结果。</p><p class="targets">支持 GitHub、Netlify、腾讯云 COS、阿里云 OSS。</p><a class="secondary" href="guide.html#publish">了解发布流程</a></div>
       </div>
     </section>
